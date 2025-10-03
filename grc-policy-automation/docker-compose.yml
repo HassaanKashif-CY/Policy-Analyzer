@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/data/uploads
+      - ./data:/data
+    environment:
+      - UPLOAD_DIR=/data/uploads
+    restart: unless-stopped
+# Frontend can be run separately with npm run dev, or add a service here if you want.

@@ -1,0 +1,32 @@
+[
+  {
+    "control_id": "S-73",
+    "title": "Separation of duties enforced",
+    "description": "Verify duties are segregated to reduce risk of fraud/errors.",
+    "frameworks": ["Internal", "ISO27001:AC-5"],
+    "example_clauses": [
+      "The organization enforces separation of duties so that no single individual has end-to-end control over critical transactions.",
+      "Role-based access privileges shall be granted in accordance with job responsibilities and approvals."
+    ]
+  },
+  {
+    "control_id": "C-01",
+    "title": "Acceptable Use Policy",
+    "description": "Users must follow rules for acceptable use of company systems.",
+    "frameworks": ["Internal", "ISO27001:A.8"],
+    "example_clauses": [
+      "Users shall only use company systems for authorized business purposes.",
+      "Personal use is permitted only if it does not interfere with work duties and complies with this policy."
+    ]
+  },
+  {
+    "control_id": "E-ENC-01",
+    "title": "Encryption for data at rest",
+    "description": "Sensitive data at rest must be protected using industry standard encryption.",
+    "frameworks": ["Internal", "NIST"],
+    "example_clauses": [
+      "Sensitive data stored on company-managed storage must be encrypted at rest using AES-256 or equivalent.",
+      "Encryption keys must be managed in an approved key management solution."
+    ]
+  }
+]
